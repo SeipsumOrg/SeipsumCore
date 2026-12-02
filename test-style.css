@@ -1055,3 +1055,58 @@ html.dark-theme .language-switch a {
   }
 
 }
+
+/* ========================================================= */
+   /* PREMIUM TEST — mustard brand color, BODY ONLY.
+      The sticky bar (language switch, word buttons, dropdown,
+      theme toggle) is deliberately excluded and keeps its
+      current styling. Only in-body controls get mustard. */
+/* ========================================================= */
+
+/* --- Buttons in the body: solid mustard, black text --- */
+button,
+.cookie-banner button,
+.tts-btn {
+  background: #D9A441;
+  color: #111111;
+  border: 1px solid #111111;
+}
+
+button:hover,
+.cookie-banner button:hover,
+.tts-btn:hover {
+  background: #111111;   /* invert on hover: black plate, white text */
+  color: #ffffff;
+  opacity: 1;
+}
+
+/* --- Contact email link: mustard chip --- */
+.contact-email a {
+  background: #D9A441;
+  color: #111111;
+  padding: 6px 14px;
+  border-radius: 4px;
+  border-bottom: 2px solid #111111;
+}
+
+.contact-email a:hover {
+  opacity: 0.9;
+}
+
+/* --- Dark mode: same mustard, hover inverts to white --- */
+.dark-theme button,
+.dark-theme .cookie-banner button,
+.dark-theme .tts-btn,
+.dark-theme .contact-email a {
+  background: #D9A441 !important;
+  color: #111111 !important;
+  border-color: #111111 !important;
+}
+
+.dark-theme button:hover,
+.dark-theme .cookie-banner button:hover,
+.dark-theme .tts-btn:hover,
+.dark-theme .contact-email a:hover {
+  background: #ffffff !important;
+  color: #111111 !important;
+}
