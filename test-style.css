@@ -1110,3 +1110,26 @@ button:hover,
   background: #ffffff !important;
   color: #111111 !important;
 }
+
+/* Mustard link boxes — every link inside the page content.
+   Rounded corners, matching the audio buttons. */
+.container a {
+  display: inline-block;
+  background-color: #D9A441;
+  color: #111;
+  padding: 8px 16px;
+  border: 2px solid #111;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.container a:hover {
+  background-color: #c8922e;
+  transform: translateY(-2px);
+}
+
+.dark-theme .container a {
+  border-color: #fff;
+}
