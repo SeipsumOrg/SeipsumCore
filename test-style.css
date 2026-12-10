@@ -1131,5 +1131,5 @@ button:hover,
 }
 
 .dark-theme .container a {
-  border-color: #fff;
+  border-color: #111;   /* same dark border in both themes */
 }
