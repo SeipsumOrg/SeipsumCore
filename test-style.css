@@ -1133,3 +1133,34 @@ button:hover,
 .dark-theme .container a {
   border-color: #111;   /* same dark border in both themes */
 }
+
+/* ========================================================= */
+   /* FIX 1 — sticky bar: hamburger + Pages + Access side by side */
+/* ========================================================= */
+
+.left-section {
+  flex-direction: row;      /* was column: everything stacked */
+  align-items: flex-start;  /* keep the top alignment system */
+  gap: 14px;                /* horizontal breathing room between menus */
+}
+
+/* ========================================================= */
+   /* FIX 2 — footer links: plain, never mustard */
+/* ========================================================= */
+
+footer a,
+.footer-links a,
+.footer-collaboration a {
+  background: transparent;
+  color: var(--accent);
+  padding: 0;
+  border: none;
+  border-radius: 0;
+}
+
+footer a:hover,
+.footer-links a:hover,
+.footer-collaboration a:hover {
+  background: transparent;
+  opacity: 0.8;
+}
