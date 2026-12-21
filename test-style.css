@@ -1165,3 +1165,16 @@ footer a:hover,
   background: transparent;
   opacity: 0.8;
 }
+
+/* ========================================================= */
+   /* FIX 3 — dark theme: link-box text black on mustard,
+      white on hover. White theme untouched. */
+/* ========================================================= */
+
+html.dark-theme .container a {
+  color: #111111 !important;   /* black on mustard, like light theme */
+}
+
+html.dark-theme .container a:hover {
+  color: #ffffff !important;   /* white on hover, matching TTS buttons */
+}
