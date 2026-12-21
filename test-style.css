@@ -107,20 +107,24 @@ body {
   margin-left: auto;  /* Pushes the entire group to the right */
 }
 
-/* Left-side container: hamburger on the top line; Pages + Access
-   side by side BELOW it, starting from the extreme left */
+
+/* Left-side container: hamburger on its own line; the two word
+   menus wrap onto the next line, flush left */
 .left-section {
   display: flex;
-  flex-direction: row;       /* menus sit next to each other */
-  align-items: flex-start;   /* top alignment system preserved */
-  gap: 14px;                 /* horizontal space between the menus */
+  flex-direction: row;      /* row + wrap = two lines */
+  flex-wrap: wrap;
+  align-items: flex-start;
+  column-gap: 14px;         /* space between Pages and Access */
+  row-gap: 10px;            /* space between hamburger line and menus line */
 }
 
-/* Push the two word-button menus down so they start under the
-   hamburger: hamburger height 46px + the 10px gap */
-.left-section > .menu-wrapper:not(:first-child) {
-  margin-top: 56px;
+/* The hamburger wrapper takes the full width, forcing itself
+   onto its own line and pushing the word menus below it */
+.left-section > .menu-wrapper:first-child {
+  flex-basis: 100%;
 }
+
 
 /* Word button — plain text, like language switch */
 .word-btn {
