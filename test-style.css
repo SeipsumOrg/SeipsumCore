@@ -1178,3 +1178,30 @@ html.dark-theme .container a {
 html.dark-theme .container a:hover {
   color: #ffffff !important;   /* white on hover, matching TTS buttons */
 }
+
+/* ========================================================= */
+   /* FIX 4 — dark theme bottom-of-page corrections.
+      1. Footer links restored: white text, blue on hover
+         (as before the mustard experiment).
+      2. Contact email box: hover keeps the mustard box,
+         text flips white on a black plate. */
+/* ========================================================= */
+
+/* 1. Footer + collaboration links: back to normal dark-theme
+      colors — NOT black-on-mustard, NOT white-on-hover */
+html.dark-theme .container footer a,
+html.dark-theme .container .footer-collaboration a {
+  color: #f0f0f0 !important;
+}
+
+html.dark-theme .container footer a:hover,
+html.dark-theme .container .footer-collaboration a:hover {
+  color: #6d8ee8 !important;
+}
+
+/* 2. Contact email: on hover the box goes black (not white),
+      so the white text stays readable on it */
+html.dark-theme .contact-email a:hover {
+  background: #111111 !important;
+  color: #ffffff !important;
+}
