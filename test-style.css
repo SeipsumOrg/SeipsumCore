@@ -1135,16 +1135,6 @@ button:hover,
 }
 
 /* ========================================================= */
-   /* FIX 1 — sticky bar: hamburger + Pages + Access side by side */
-/* ========================================================= */
-
-.left-section {
-  flex-direction: row;      /* was column: everything stacked */
-  align-items: flex-start;  /* keep the top alignment system */
-  gap: 14px;                /* horizontal breathing room between menus */
-}
-
-/* ========================================================= */
    /* FIX 2 — footer links: plain, never mustard */
 /* ========================================================= */
 
