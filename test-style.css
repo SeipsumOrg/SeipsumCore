@@ -1224,15 +1224,14 @@ html.dark-theme .contact-email a:hover {
 }
 
 /* ========================================================= */
-   /* FIX 5 — dark theme: quote attributions stay quiet.
-      Black-on-mustard applies to chips only, not to the
-      plain attribution links under the quotes. */
+   /* FIX 5 (revised) — dark theme: quote attributions blue,
+      distinguishable from body text. */
 /* ========================================================= */
 
 html.dark-theme .container .quote-source a {
-  color: #f0f0f0 !important;        /* white text, like other body links */
+  color: #6d8ee8 !important;        /* accent blue at rest, not white */
 }
 
 html.dark-theme .container .quote-source a:hover {
-  color: #6d8ee8 !important;        /* blue on hover, like footer links */
+  color: #8fa9f0 !important;        /* lighter blue on hover */
 }
