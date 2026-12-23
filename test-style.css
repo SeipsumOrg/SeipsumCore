@@ -1222,3 +1222,17 @@ html.dark-theme .contact-email a:hover {
   background: transparent;
   opacity: 0.8;
 }
+
+/* ========================================================= */
+   /* FIX 5 — dark theme: quote attributions stay quiet.
+      Black-on-mustard applies to chips only, not to the
+      plain attribution links under the quotes. */
+/* ========================================================= */
+
+html.dark-theme .container .quote-source a {
+  color: #f0f0f0 !important;        /* white text, like other body links */
+}
+
+html.dark-theme .container .quote-source a:hover {
+  color: #6d8ee8 !important;        /* blue on hover, like footer links */
+}
