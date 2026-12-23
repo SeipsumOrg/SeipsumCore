@@ -1199,9 +1199,9 @@ html.dark-theme .container .footer-collaboration a:hover {
   color: #6d8ee8 !important;
 }
 
-/* 2. Contact email: on hover the box goes black (not white),
-      so the white text stays readable on it */
+/* 2. Contact email: on hover the box keeps the mustard background,
+      only the text flips white — same behaviour as all other links */
 html.dark-theme .contact-email a:hover {
-  background: #111111 !important;
+  background: #D9A441 !important;   /* mustard stays, no black plate */
   color: #ffffff !important;
 }
