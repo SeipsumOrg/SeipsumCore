@@ -1205,3 +1205,20 @@ html.dark-theme .contact-email a:hover {
   background: #D9A441 !important;   /* mustard stays, no black plate */
   color: #ffffff !important;
 }
+
+/* Quote attributions: quiet links, never mustard boxes */
+.quote-source a {
+  display: inline;
+  background: transparent;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  text-decoration: underline;
+  font-weight: 500;
+  transition: opacity 0.2s ease;
+}
+
+.quote-source a:hover {
+  background: transparent;
+  opacity: 0.8;
+}
