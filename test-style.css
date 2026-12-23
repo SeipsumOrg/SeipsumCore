@@ -1067,14 +1067,19 @@ html.dark-theme .language-switch a {
 
 }
 
-/* ========================================================= */
-   /* PREMIUM TEST — mustard brand color, BODY ONLY.
-      The sticky bar (language switch, word buttons, dropdown,
-      theme toggle) is deliberately excluded and keeps its
-      current styling. Only in-body controls get mustard. */
-/* ========================================================= */
+/* =========================================================
+   SEIPSUM — LINK SYSTEM (test overlay)
+   One place, both themes, every category defined explicitly.
+   Categories:
+   1. Buttons (form / cookie / TTS): mustard → black plate on hover
+   2. Link chips (.container a, .contact-email a): mustard box,
+      black text at rest, white text on hover, box never changes
+   3. Quiet links (quote attributions, footer, collaboration):
+      accent color, underlined, no box; accent blue in dark theme
+   ========================================================= */
 
-/* --- Buttons in the body: solid mustard, black text --- */
+/* ---------- 1. BUTTONS ---------- */
+
 button,
 .cookie-banner button,
 .tts-btn {
@@ -1086,152 +1091,117 @@ button,
 button:hover,
 .cookie-banner button:hover,
 .tts-btn:hover {
-  background: #111111;   /* invert on hover: black plate, white text */
+  background: #111111;      /* buttons invert: black plate, white text */
   color: #ffffff;
   opacity: 1;
 }
 
-/* --- Contact email link: mustard chip --- */
+/* ---------- 2. LINK CHIPS ---------- */
+
+.container a,
 .contact-email a {
-  background: #D9A441;
-  color: #111111;
-  padding: 6px 14px;
-  border-radius: 4px;
-  border-bottom: 2px solid #111111;
-}
-
-.contact-email a:hover {
-  opacity: 0.9;
-}
-
-/* --- Dark mode: same mustard, hover inverts to white --- */
-.dark-theme button,
-.dark-theme .cookie-banner button,
-.dark-theme .tts-btn,
-.dark-theme .contact-email a {
-  background: #D9A441 !important;
-  color: #111111 !important;
-  border-color: #111111 !important;
-}
-
-.dark-theme button:hover,
-.dark-theme .cookie-banner button:hover,
-.dark-theme .tts-btn:hover,
-.dark-theme .contact-email a:hover {
-  background: #ffffff !important;
-  color: #111111 !important;
-}
-
-/* Mustard link boxes — every link inside the page content.
-   Rounded corners, matching the audio buttons. */
-.container a {
   display: inline-block;
   background-color: #D9A441;
-  color: #111;
+  color: #111111;
   padding: 8px 16px;
   border: 2px solid #111;
   border-radius: 10px;
   text-decoration: none;
   font-weight: 600;
-  transition: background-color 0.2s ease, transform 0.2s ease;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
 }
 
-.container a:hover {
-  background-color: #c8922e;
+.container a:hover,
+.contact-email a:hover {
+  background-color: #D9A441;   /* the box never changes colour */
+  color: #ffffff;              /* only the text flips to white */
   transform: translateY(-2px);
+  opacity: 1;
 }
 
-.dark-theme .container a {
-  border-color: #111;   /* same dark border in both themes */
-}
+/* ---------- 3. QUIET LINKS (no box, accent colour) ---------- */
 
-/* ========================================================= */
-   /* FIX 2 — footer links: plain, never mustard */
-/* ========================================================= */
-
+.container .quote-source a,
+.container footer a,
+.container .footer-collaboration a,
 footer a,
 .footer-links a,
 .footer-collaboration a {
+  display: inline;
   background: transparent;
   color: var(--accent);
   padding: 0;
   border: none;
   border-radius: 0;
+  text-decoration: underline;
+  font-weight: 500;
+  transition: color 0.2s ease, opacity 0.2s ease;
 }
 
+.container .quote-source a:hover,
+.container footer a:hover,
+.container .footer-collaboration a:hover,
 footer a:hover,
 .footer-links a:hover,
 .footer-collaboration a:hover {
   background: transparent;
+  color: var(--accent);
   opacity: 0.8;
 }
 
-/* ========================================================= */
-   /* FIX 3 — dark theme: link-box text black on mustard,
-      white on hover. White theme untouched. */
-/* ========================================================= */
+/* ---------- 4. DARK THEME — every category, explicitly ---------- */
 
-html.dark-theme .container a {
-  color: #111111 !important;   /* black on mustard, like light theme */
+/* Chips: black on mustard at rest, white on hover, box stays mustard */
+html.dark-theme .container a,
+html.dark-theme .contact-email a {
+  background-color: #D9A441 !important;
+  color: #111111 !important;
+  border-color: #111111 !important;
 }
 
-html.dark-theme .container a:hover {
-  color: #ffffff !important;   /* white on hover, matching TTS buttons */
+html.dark-theme .container a:hover,
+html.dark-theme .contact-email a:hover {
+  background-color: #D9A441 !important;
+  color: #ffffff !important;
+  opacity: 1 !important;
 }
 
-/* ========================================================= */
-   /* FIX 4 — dark theme bottom-of-page corrections.
-      1. Footer links restored: white text, blue on hover
-         (as before the mustard experiment).
-      2. Contact email box: hover keeps the mustard box,
-         text flips white on a black plate. */
-/* ========================================================= */
-
-/* 1. Footer + collaboration links: back to normal dark-theme
-      colors — NOT black-on-mustard, NOT white-on-hover */
+/* Quiet links: accent blue at rest, lighter blue on hover,
+   never white, never boxed — in the container or out of it */
+html.dark-theme .container .quote-source a,
 html.dark-theme .container footer a,
-html.dark-theme .container .footer-collaboration a {
-  color: #f0f0f0 !important;
-}
-
-html.dark-theme .container footer a:hover,
-html.dark-theme .container .footer-collaboration a:hover {
+html.dark-theme .container .footer-collaboration a,
+html.dark-theme footer a,
+html.dark-theme .footer-links a,
+html.dark-theme .footer-collaboration a {
+  background: transparent !important;
   color: #6d8ee8 !important;
 }
 
-/* 2. Contact email: on hover the box keeps the mustard background,
-      only the text flips white — same behaviour as all other links */
-html.dark-theme .contact-email a:hover {
-  background: #D9A441 !important;   /* mustard stays, no black plate */
+html.dark-theme .container .quote-source a:hover,
+html.dark-theme .container footer a:hover,
+html.dark-theme .container .footer-collaboration a:hover,
+html.dark-theme footer a:hover,
+html.dark-theme .footer-links a:hover,
+html.dark-theme .footer-collaboration a:hover {
+  background: transparent !important;
+  color: #8fa9f0 !important;
+  opacity: 1 !important;
+}
+
+/* Buttons: same mustard system in dark, black plate on hover */
+html.dark-theme button,
+html.dark-theme .cookie-banner button,
+html.dark-theme .tts-btn {
+  background: #D9A441 !important;
+  color: #111111 !important;
+  border-color: #111111 !important;
+}
+
+html.dark-theme button:hover,
+html.dark-theme .cookie-banner button:hover,
+html.dark-theme .tts-btn:hover {
+  background: #111111 !important;
   color: #ffffff !important;
-}
-
-/* Quote attributions: quiet links, never mustard boxes */
-.quote-source a {
-  display: inline;
-  background: transparent;
-  padding: 0;
-  border: none;
-  border-radius: 0;
-  text-decoration: underline;
-  font-weight: 500;
-  transition: opacity 0.2s ease;
-}
-
-.quote-source a:hover {
-  background: transparent;
-  opacity: 0.8;
-}
-
-/* ========================================================= */
-   /* FIX 5 (revised) — dark theme: quote attributions blue,
-      distinguishable from body text. */
-/* ========================================================= */
-
-html.dark-theme .container .quote-source a {
-  color: #6d8ee8 !important;        /* accent blue at rest, not white */
-}
-
-html.dark-theme .container .quote-source a:hover {
-  color: #8fa9f0 !important;        /* lighter blue on hover */
+  opacity: 1 !important;
 }
