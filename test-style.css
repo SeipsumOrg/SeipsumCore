@@ -1129,7 +1129,7 @@ footer a,
 .footer-collaboration a {
   display: inline;
   background: transparent;
-  color: var(--accent);
+  color: #2563eb;              /* ← was var(--accent); explicit blue */
   padding: 0;
   border: none;
   border-radius: 0;
@@ -1145,7 +1145,7 @@ footer a:hover,
 .footer-links a:hover,
 .footer-collaboration a:hover {
   background: transparent;
-  color: var(--accent);
+  color: #1d4ed8;              /* ← darker blue on hover, was var(--accent) */
   opacity: 0.8;
 }
 
