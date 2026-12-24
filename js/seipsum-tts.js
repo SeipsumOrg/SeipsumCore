@@ -66,6 +66,16 @@
   //   button, isPageButton }
   var pageButton = null;
 
+    // Public surface for the sticky audio button (and future controls)
+  var pageSections = [];          // sections found at init, for page playback
+  var api = { onChange: null };   // sticky button registers here
+
+  function notify() {
+    if (typeof api.onChange === 'function') {
+      api.onChange(!!session && !session.paused, !!session && !!session.paused);
+    }
+  }
+
   // ---------- text preparation ----------
 
   // Split text into sentence-ish chunks (with section reference).
@@ -143,6 +153,7 @@
     session = null;
     clearHighlight();
     syncButtons();
+    notify();
   }
 
   function clearHighlight() {
@@ -389,6 +400,7 @@
 
   function init() {
     if (!('speechSynthesis' in window)) return;
+    pageSections = sections;
 
     CUR_LANG = pageLang();
     PREFERRED_LANG = LANG_PREFS[CUR_LANG];
@@ -448,4 +460,17 @@
   } else {
     init();
   }
+
+  window.seipsumTTS = api;
+  api.toggle = function () {
+    if (!session) {
+      playWholePage(pageSections);
+    } else {
+      togglePause();
+    }
+  };
+  api.isPlaying = function () { return !!session && !session.paused; };
+  api.isPaused  = function () { return !!session && !!session.paused; };
+  api.onChange  = null;
+  
 })();
