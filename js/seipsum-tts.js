@@ -268,6 +268,7 @@
     if (session && session.isPageButton && pageButton) {
       pageButton.textContent = session.paused ? RESUME_LABEL : PAGE_PAUSE_LABEL;
     }
+    notify();   // ← add: sticky button (and any future control) hears every change
   }
 
   // ---------- control bar ----------
@@ -400,7 +401,7 @@
 
   function init() {
     if (!('speechSynthesis' in window)) return;
-    pageSections = sections;
+    
 
     CUR_LANG = pageLang();
     PREFERRED_LANG = LANG_PREFS[CUR_LANG];
@@ -424,6 +425,7 @@
       }
     }
     if (!sections.length) return;
+    pageSections = sections;    // ← here, once the array is real
 
     sections.forEach(function (section) {
       var controls = document.createElement('div');
