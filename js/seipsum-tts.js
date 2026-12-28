@@ -471,6 +471,7 @@
       togglePause();
     }
   };
+  api.stop = stopAll;   // ← add this line: full stop of any session
   api.isPlaying = function () { return !!session && !session.paused; };
   api.isPaused  = function () { return !!session && !!session.paused; };
   api.onChange  = null;
