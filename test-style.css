@@ -1273,3 +1273,10 @@ html.dark-theme #sticky-audio-btn:hover {
     font-size: 19px;
   }
 }
+
+/* Progress ring while holding: the box-shadow turns solid,
+   showing the stop is charging */
+#sticky-audio-btn.holding {
+  transform: scale(0.92);
+  box-shadow: 0 0 0 6px rgba(17, 17, 17, 0.35);
+}
