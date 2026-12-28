@@ -642,7 +642,51 @@ Seipsum</a>
 
   </div>
 
-  <!-- BANNER COOKIES + scripts — copiați verbatim din landing.html -->
+   <!-- COOKIES BANNER -->
+</div>
+  <div id="cookie-banner" class="cookie-banner">
+  <p>
+    Seipsum uses minimal analytics technologies to improve clarity, structure, and website experience.
+  </p>
+  <div class="cookie-actions">
+    <button id="cookie-accept">
+      Accept
+    </button>
+    <a href="/privacy-policy-en.html">
+      Learn More
+    </a>
+  </div>
+
+</div>
+
+  
+<!-- JAVASCRIPT COOKIES BANNER -->
+ <script>
+document.addEventListener('DOMContentLoaded', () => {
+
+  const banner = document.getElementById('cookie-banner');
+  const button = document.getElementById('cookie-accept');
+
+  if (!banner || !button) return;
+
+  if (localStorage.getItem('seipsum_cookie_accept')) {
+    banner.style.display = 'none';
+  }
+
+  button.addEventListener('click', () => {
+    localStorage.setItem('seipsum_cookie_accept', 'true');
+    banner.style.display = 'none';
+  });
+
+});
+
+</script>
+
+
+<script src="js/ui-menu.js"></script>
+  <script src="js/theme-toggle.js"></script>
+  <script src="/js/seipsum-tts.js" defer></script>
+
 
 </body>
 </html>
