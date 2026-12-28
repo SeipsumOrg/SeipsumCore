@@ -46,5 +46,27 @@
     }
   });
 
+     btn.addEventListener('pointerdown', function () {
+    held = false;
+    btn.classList.add('holding');
+    holdTimer = setTimeout(function () {
+      held = true;
+      btn.classList.remove('holding');
+      if (window.seipsumTTS && window.seipsumTTS.stop) {
+        window.seipsumTTS.stop();
+      }
+    }, HOLD_MS);
+  });
+
+  btn.addEventListener('pointerup', function () {
+    btn.classList.remove('holding');
+    clearTimeout(holdTimer);
+  });
+
+  btn.addEventListener('pointerleave', function () {
+    btn.classList.remove('holding');
+    clearTimeout(holdTimer);
+  });
+
   sync(false);
 })();
