@@ -240,7 +240,6 @@
     if (!session) return;
     if (session.paused) {
       session.paused = false;
-      session.stopArmed = false;   // ← add: resume disarms the pending stop
       synth.resume();
       // Some browsers forget the queue on resume; if nothing is
       // speaking, re-speak the current chunk from its start.
