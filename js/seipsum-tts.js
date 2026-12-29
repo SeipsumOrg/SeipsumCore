@@ -66,6 +66,8 @@
   //   button, isPageButton }
   var pageButton = null;
 
+  var currentUtterance = null;   // prevent Chrome GC-killing speech
+
     // Public surface for the sticky audio button (and future controls)
   var pageSections = [];          // sections found at init, for page playback
   var api = { onChange: null };   // sticky button registers here
@@ -179,6 +181,7 @@
       return;
     }
     var chunk = session.chunks[session.idx];
+    var mySession = session;              // ← pin THIS session
     highlightSection(chunk.sectionEl);
 
     var u = new SpeechSynthesisUtterance(chunk.text);
@@ -191,15 +194,16 @@
     }
     u.rate = rate;
     u.onend = function () {
-      if (!session || session.paused) return;
+      if (!session || session !== mySession || session.paused) return;  // ← stale events ignored
       session.idx++;
       speakCurrent();
     };
     u.onerror = function () {
-      if (!session) return;
+      if (!session || session !== mySession) return;   // ← same guard
       session.idx = session.chunks.length; // don't loop on error
       stopAll();
     };
+    currentUtterance = u;
     synth.speak(u);
   }
 
@@ -240,6 +244,7 @@
     if (!session) return;
     if (session.paused) {
       session.paused = false;
+      session.stopArmed = false;   // ← add: resume disarms the pending stop
       synth.resume();
       // Some browsers forget the queue on resume; if nothing is
       // speaking, re-speak the current chunk from its start.
