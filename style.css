@@ -1085,3 +1085,142 @@ html.dark-theme .language-switch a {
     columns: 1;
   }
 }
+
+
+/* =========================================================
+   LINK SYSTEM — mustard brand styling, both themes.
+   One place, every category defined explicitly.
+   Categories:
+   1. Buttons (form / cookie / TTS): mustard → black plate on hover
+   2. Link chips (.container a, .contact-email a): mustard box,
+      black text at rest, white text on hover, box never changes
+   3. Quiet links (quote attributions, footer, collaboration):
+      blue, underlined, no box; lighter blue on hover
+   ========================================================= */
+
+/* ---------- 1. BUTTONS ---------- */
+
+button,
+.cookie-banner button,
+.tts-btn {
+  background: #D9A441;
+  color: #111111;
+  border: 1px solid #111111;
+}
+
+button:hover,
+.cookie-banner button:hover,
+.tts-btn:hover {
+  background: #111111;      /* buttons invert: black plate, white text */
+  color: #ffffff;
+  opacity: 1;
+}
+
+/* ---------- 2. LINK CHIPS ---------- */
+
+.container a,
+.contact-email a {
+  display: inline-block;
+  background-color: #D9A441;
+  color: #111111;
+  padding: 8px 16px;
+  border: 2px solid #111;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.container a:hover,
+.contact-email a:hover {
+  background-color: #D9A441;   /* the box never changes colour */
+  color: #ffffff;              /* only the text flips to white */
+  transform: translateY(-2px);
+  opacity: 1;
+}
+
+/* ---------- 3. QUIET LINKS (no box, blue in both themes) ---------- */
+
+.container .quote-source a,
+.container footer a,
+.container .footer-collaboration a,
+footer a,
+.footer-links a,
+.footer-collaboration a {
+  display: inline;
+  background: transparent;
+  color: #2563eb;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  text-decoration: underline;
+  font-weight: 500;
+  transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+.container .quote-source a:hover,
+.container footer a:hover,
+.container .footer-collaboration a:hover,
+footer a:hover,
+.footer-links a:hover,
+.footer-collaboration a:hover {
+  background: transparent;
+  color: #1d4ed8;
+  opacity: 1;
+}
+
+/* ---------- 4. DARK THEME — every category, explicitly ---------- */
+
+/* Chips: black on mustard at rest, white on hover, box stays mustard */
+html.dark-theme .container a,
+html.dark-theme .contact-email a {
+  background-color: #D9A441 !important;
+  color: #111111 !important;
+  border-color: #111111 !important;
+}
+
+html.dark-theme .container a:hover,
+html.dark-theme .contact-email a:hover {
+  background-color: #D9A441 !important;
+  color: #ffffff !important;
+  opacity: 1 !important;
+}
+
+/* Quiet links: accent blue at rest, lighter blue on hover */
+html.dark-theme .container .quote-source a,
+html.dark-theme .container footer a,
+html.dark-theme .container .footer-collaboration a,
+html.dark-theme footer a,
+html.dark-theme .footer-links a,
+html.dark-theme .footer-collaboration a {
+  background: transparent !important;
+  color: #6d8ee8 !important;
+}
+
+html.dark-theme .container .quote-source a:hover,
+html.dark-theme .container footer a:hover,
+html.dark-theme .container .footer-collaboration a:hover,
+html.dark-theme footer a:hover,
+html.dark-theme .footer-links a:hover,
+html.dark-theme .footer-collaboration a:hover {
+  background: transparent !important;
+  color: #8fa9f0 !important;
+  opacity: 1 !important;
+}
+
+/* Buttons: same mustard system in dark, black plate on hover */
+html.dark-theme button,
+html.dark-theme .cookie-banner button,
+html.dark-theme .tts-btn {
+  background: #D9A441 !important;
+  color: #111111 !important;
+  border-color: #111111 !important;
+}
+
+html.dark-theme button:hover,
+html.dark-theme .cookie-banner button:hover,
+html.dark-theme .tts-btn:hover {
+  background: #111111 !important;
+  color: #ffffff !important;
+  opacity: 1 !important;
+}
