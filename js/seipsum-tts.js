@@ -401,6 +401,7 @@
     });
     bar.appendChild(pageButton);
   }
+  
 
   // ---------- init ----------
 
