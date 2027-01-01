@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+  <!-- Critical dark theme (SS) — same as all pages -->
+  <script>
+    (function() {
+      const theme = localStorage.getItem('theme') || 'light';
+      if (theme === 'dark') {
+        document.documentElement.classList.add('dark-theme');
+      }
+    })();
+  </script>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ===== Primary SEO ===== -->
+  <title>Despre Identitate — Definiții | Mecanisme | Dinamică</title>
+  <meta name="description"
+  content="Mecanismele identității în cogniție: ce este identitatea — reprezentarea pe care un câmp o deține despre sine, cum este construită prin diferențiere și comprimare, ce acționează asupra ei, și cum se susține sau se revisează prin propriile ei întoarceri. Nu sfaturi, ci mecanisme. Fiecare pagină poate fi ascultată — ascultă în loc să citești.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://seipsum.org/despre-identitate.html">
+
+  <!-- ===== Language pair ===== -->
+  <link rel="alternate" hreflang="en" href="https://seipsum.org/on-identity-en.html">
+  <link rel="alternate" hreflang="ro" href="https://seipsum.org/despre-identitate.html">
+  <link rel="alternate" hreflang="x-default" href="https://seipsum.org/on-identity-en.html">
+
+  <!-- ===== Open Graph ===== -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Seipsum">
+  <meta property="og:locale" content="ro_RO">
+  <meta property="og:title" content="Despre Identitate">
+  <meta property="og:description"
+  content="Ce este identitatea — reprezentarea pe care un câmp o deține despre sine, cum este construită, ce acționează asupra ei, și cum se susține sau se revisează prin propriile ei întoarceri.">
+  <meta property="og:url" content="https://seipsum.org/despre-identitate.html">
+  <meta property="og:image" content="https://seipsum.org/images/og-seipsum.jpg">
+  <meta property="og:image:alt" content="Seipsum — Despre Identitate">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Despre Identitate">
+  <meta name="twitter:description"
+  content="Ce este identitatea — reprezentarea pe care un câmp o deține despre sine — cum este construită, ce acționează asupra ei, și cum se susține sau se revisează prin propriile ei întoarceri.">
+  <meta name="twitter:image" content="https://seipsum.org/images/og-seipsum.jpg">
+
+  <!-- ===== Site-wide assets — same inline SVG icon block as the other RO pages ===== -->
+  <link rel="icon" href="favicon.ico">
+  <link rel="icon" type="image/svg+xml" sizes="32x32" href="[SAME 32×32 data-URI — copy verbatim from an existing RO page]">
+  <link rel="apple-touch-icon" href="[SAME 180×180 data-URI — copy verbatim from an existing RO page]">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- ===== Structured data (JSON-LD) ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Despre Identitate — Definiții | Mecanisme | Dinamică",
+    "description": "Ce este identitatea — reprezentarea pe care un câmp o deține despre sine, cum este construită, ce acționează asupra ei, și cum se susține sau se revisează prin propriile ei întoarceri.",
+    "url": "https://seipsum.org/despre-identitate.html",
+    "inLanguage": "ro",
+    "datePublished": "2026-12-30",
+    "isPartOf": { "@type": "WebSite", "name": "Seipsum", "url": "https://seipsum.org" },
+    "breadcrumb": {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Seipsum", "item": "https://seipsum.org/index.html" },
+        { "@type": "ListItem", "position": 2, "name": "Despre Identitate", "item": "https://seipsum.org/despre-identitate.html" }
+      ]
+    }
+  }
+  </script>
+</head>
+
+<body>
+  <header class="site-header">
+
+    <nav class="main-nav">
+      <div class="left-section">
+
+        <div class="menu-wrapper">
+          <a href="#" class="hamburger-btn js-menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+          </a>
+
+          <div class="menu-dropdown js-menu-dropdown">
+            <a href="index.html" class="home-link">1. Acasă</a>
+            <a href="landing.html">Pagina de Landing</a>
+            <a href="origin.html">2. Fondator & Origine</a>
+            <a href="index.html#Ce Este Gândirea Structurată?">1.1 Ce Este Gândirea Structurată?</a>
+            <a href="index.html#Cogniție-Umană și AI">1.2 Cogniție-Umană & AI</a>
+            <a href="origin.html#Experiență Fondator cu AI">2.1 Experiența Fondatorului cu AI</a>
+            <a href="index.html#testimonials">1.3 Testimoniale Seipsum</a>
+            <a href="index.html#recenzii fondator 1">1.4 Recenzii Fondator</a>
+            <a href="index.html#Operatiuni Seipsum">1.5 Cum Funcționează Seipsum</a>
+            <a href="index.html#problema cognitivă">1.6 Problema Cognitivă Generală</a>
+            <a href="index.html#services">1.7 Servicii Cognitive</a>
+            <a href="index.html#rezultate">1.8 Rezultatele Serviciilor Seipsum</a>
+            <a href="contact.html#contact-form">19.1 Formular de Contact</a>
+          </div>
+        </div>
+
+        <div class="menu-wrapper">
+          <a href="#" class="word-btn js-menu-toggle">▼ Pagini 10.</a> <!-- POZIȚIE PROVIZORIE -->
+          <div class="menu-dropdown js-menu-dropdown">
+            <a href="landing.html">Pagina de Landing</a>
+            <a href="logica-in-cognitie.html">3. Logica în Cogniție</a>
+            <a href="ce-este-o-problema-si-cum-se-rezolva.html">4. Ce Este o Problemă & Cum Se Rezolvă</a>
+            <a href="luarea-deciziilor-si-rezolvarea-problemelor.html">5. Luarea Deciziilor & Rezolvarea Problemelor</a>
+            <a href="a-sti-ce-sa-ignori.html">6. A Ști Ce Să Ignori</a>
+            <a href="semnal-vs-zgomot-in-gandire.html">7. Semnal vs. Zgomot în Gândire</a>
+            <a href="despre-complexitate.html">8. Despre Complexitate</a>
+            <a href="conflicte-de-valori-si-compromisuri-ascunse.html">9. Conflicte de Valori & Compromisuri Ascunse</a>
+            <a href="despre-identitate.html">10. Despre Identitate</a>
+            <a href="introducere-cognitie-umana-si-ai.html">11. Introducere în Cogniția Umană & AI</a>
+            <a href="performanta-cognitiva.html">12. Performanță Cognitive</a>
+            <a href="multitasking.html">13. Multitasking</a>
+            <a href="comunicare-dinamica.html">14. Dinamica Comunicării</a>
+            <a href="dinamica-platformelor.html">15. Dinamica Platformelor</a>
+            <a href="glosar.html">16. Glosar de Concepte</a>
+            <a href="intrebari-de-cugetare.html">17. Întrebări de Cugetare</a>
+            <a href="citate-proprii.html">18. Citate Proprii</a>
+            <a href="cuvant-diada-triada.html">19. Cuvânt Singular, Diadă, Triadă...</a>
+          </div>
+        </div>
+
+        <div class="menu-wrapper">
+          <a href="#" class="word-btn js-menu-toggle">▼ Acces</a>
+          <div class="menu-dropdown js-menu-dropdown">
+            <a href="contact.html#contact-form">Contact - Servicii Seipsum</a>
+            <a href="contact.html#general-contact">Contact - General</a>
+            <a href="intrebari-frecvente.html">Întrebări Frecvente</a>
+            <a href="landing.html">Pagina de Landing</a>
+          </div>
+        </div>
+
+      </div>
+
+      <a href="index.html" class="site-title">
+        [SAME site-logo SVG block — copy verbatim from an existing RO page]
+        Seipsum</a>
+    </nav>
+
+    <div class="right-section">
+      <a class="theme-toggle" href="javascript:void(0)">🌙</a>
+      <div class="language-switch">
+        <a href="on-identity-en.html">EN</a>
+        <a href="despre-identitate.html">RO</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+
+<!-- ===================== -->
+<!-- HERO -->
+<!-- ===================== -->
+
+    <header class="hero">
+      <h1>Despre Identitate — Definiții | Mecanisme | Dinamică</h1>
+      <br>
+      <p class="subtitle">
+        Identitatea nu este ceea ce este un câmp. Este reprezentarea pe care un câmp o deține despre ceea ce este — comprimată din ceea ce a păstrat, portantă pentru tot ceea ce operează mai departe, și confirmată sau tensionată de ceea ce se întoarce din ea. Este o structură ca oricare alta pe care o deține câmpul: construită prin operațiuni, menținută prin întoarceri, revizabilă prin restructurare. Această pagină descrie acea structură și mecanismele care acționează asupra ei — nu ca îndrumare despre identitatea cuiva, ci ca mecanismele auto-reprezentării în interiorul cogniției.
+      </p>
+      <br>
+      <p class="core-idea core-main">
+        Obiectivul de aici nu este să spunem cuiva cine este, ci să descriem mecanismele: din ce este făcută auto-reprezentarea, cum este construită prin diferențiere și comprimare, de ce se simte ca un fapt și nu ca o structură, ce acționează asupra ei — și de ce se schimbă atât de rar, și prin ce operațiune atunci când o face.
+      </p>
+      <br>
+      <br>
+      <br>
+      <br>
+      <p class="audio-note">🔊 Fiecare pagină poate fi ascultată — apasă „Ascultă" pe orice secțiune, sau „Ascultă întreaga pagină".</p>
+    </header>
+
+    <br>
+    <br>
+
+<!-- ===================== -->
+<!-- OBSERVAȚIA PRINCIPALĂ -->
+<!-- ===================== -->
+
+    <section class="section">
+      <h2>Observația Principală</h2>
+      <br>
+      <em>
+        <h3>Identitatea nu este purtată de ceea ce s-a întâmplat. Este purtată de ceea ce a fost păstrat. Două câmpuri pot trece prin aceiași ani și pot deține identități diferite — nu pentru că li s-au întâmplat lucruri diferite, ci pentru că au păstrat lucruri diferite, iar ceea ce a fost păstrat a fost comprimat în structuri diferite. Identitatea este comprimarea: reprezentarea pe care un câmp o deține despre sine, construită prin aceleași operațiuni care construiesc orice altă reprezentare pe care o deține. De aceea poate fi descrisă mecanic — și de aceea a o descrie mecanic este deja altceva decât a o trăi ca fapt.</h3>
+      </em>
+    </section>
+
+<!-- ===================== -->
+<!-- DEFINIȚII -->
+<!-- ===================== -->
+
+    <section class="section">
+      <h2>Ce Este Identitatea — În Cogniție</h2>
+      <br>
+      <em>
+        <p class="conclusion">
+          În cogniție, identitatea este o auto-reprezentare: o structură comprimată pe care câmpul o deține despre sine — iar identitatea nu este niciuna dintre părțile ei, ci structura ca întreg, făcându-și lucrarea:
+        </p>
+      </em>
+      <ul>
+        <li><strong>Ce a fost păstrat</strong> — ceea ce câmpul a diferențiat ca aparținând reprezentării: rezultate, evaluări, momente, capacități. Ce a fost păstrat este selectiv prin natură — o comprimare, nu o înregistrare. Ce a fost păstrat și ce nu este el însuși o structură, și de regulă una neexaminată.</li>
+        <br>
+        <li><strong>Angajamentele portante</strong> — puținele elemente pe care se sprijină reprezentarea: ceea ce câmpul deține ca putând și neputând face, ca fiind important și neimportant, ca asemenea și disasemănător. Cea mai mare parte a reprezentării atârnă de acestea; ele sunt motivul pentru care identitatea se simte singulară, deși este asamblată.</li>
+        <br>
+        <li><strong>Granițele</strong> — ceea ce este exclus: ceea ce câmpul deține ca nefiind sine. Granița face la fel de multă lucrare ca și conținutul — un câmp știe ce este, în parte, prin ceea ce deține că nu este.</li>
+      </ul>
+      <br>
+      <p>
+        De aceea identitatea funcționează ca un filtru: fiecare input nou — un rezultat, o remarcă, o oportunitate — este citit prin auto-reprezentare înainte ca orice altceva să i se întâmple. Ceea ce se potrivește este păstrat drept dovadă; ceea ce nu se potrivește este scos din numărare. Reprezentarea nu este un rezumat pasiv al unei vieți. Este o structură activă care decide la ce va conta viața.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>Ce Nu Este Identitatea</h2>
+      <br>
+      <em>
+        <p class="conclusion">
+          Atașat în mod comun conceptului de identitate este conceptul că aceasta este o esență fixă — ceva ce un câmp este, sub operațiunile lui. Mecanismele separă ceea ce este identitatea de ceea ce se simte ea, și de ceea ce doar seamănă cu ea:
+        </p>
+      </em>
+      <ul>
+        <li><strong>Identitatea nu este trecutul.</strong> Trecutul este o înregistrare; identitatea este o comprimare a înregistrării — iar comprimările selectează. Ceea ce s-a întâmplat este fix; ceea ce a fost păstrat ca fiind întâmplat nu este. Un câmp poate purta evenimente identice ca fapt sub reprezentări care le fac portante într-un câmp și marginale în altul.</li>
+        <br>
+        <li><strong>Identitatea nu este o stare.</strong> Dispozițiile, energiile și eșecurile trec prin câmp; auto-reprezentarea este structura care le interpretează. Un câmp care citește o stare drept afirmație despre identitate („acesta sunt eu") a confundat o citire trecătoare cu aparatul de citit.</li>
+        <br>
+        <li><strong>Identitatea nu este un rol.</strong> Un rol este o reprezentare deținută la un nivel — profesional, familial, public — iar un câmp deține mai multe. Acestea se pot contrazice între ele fără ca auto-reprezentarea să se rupă, pentru că fiecare rol este o comprimare făcută pentru un context, nu comprimarea însăși.</li>
+        <br>
+        <li><strong>Identitatea nu este apărată din natură.</strong> Apărarea este o operațiune pe care un câmp o poate rula asupra auto-reprezentării — și una comună — dar este o operațiune, nu o lege. Reprezentarea poate fi și examinată, diferențiată și restructurată; necesitatea resimțită a apărării este structura protejându-se pe sine, nu structura fiind necesară.</li>
+      </ul>
+      <br>
+      <em>
+        <p>
+          Separarea nu este respingătoare. Auto-reprezentarea este reală, consecventă, și adesea portantă pentru stabilitatea câmpului — ceea ce este exact motivul pentru care merită descrise mecanismele ei: structurile atât de consecvente răsplătesc a fi văzute drept structuri.
+        </p>
+      </em>
+    </section>
+
+<!-- ===================== -->
+<!-- MECANISME -->
+<!-- ===================== -->
+
+    <section class="section">
+      <h2>Cum Este Construită Identitatea</h2>
+      <br>
+      <em>
+        <p class="conclusion">
+          Auto-reprezentarea nu este primită. Este construită — prin aceleași trei operațiuni care construiesc orice structură pe care o deține câmpul:
+        </p>
+      </em>
+      <ul>
+        <li><strong>Diferențierea.</strong> Câmpul separă ce aparține reprezentării de ce nu aparține: aceasta este păstrată drept „eu", aceasta este exclusă drept „nu eu", aceasta este păstrată drept excepție. Separările sunt făcute devreme, mai mult fără examinare, și odată făcute fac lucrarea liniștită de a decide ce vor însemna inputurile viitoare.</li>
+        <br>
+        <li><strong>Comprimarea.</strong> Ceea ce a fost păstrat este comprimat — multe experiențe în puține structuri: capacități, tendințe, caractere. Comprimarea este ceea ce face reprezentarea utilizabilă; este și ceea ce o face cu pierderi. Ceea ce a fost comprimat în afara nu încetează să fi fost adevărat — încetează să conteze.</li>
+        <br>
+        <li><strong>Aranjarea portantă.</strong> Structura comprimată nu atârnă uniform. Puține angajamente poartă cea mai mare parte a ei — iar acestea, nu reprezentarea ca întreg, sunt ceea ce un câmp experimentează ca fiind non-negociabil. Ceea ce se simte ca identitate în întregime este, mecanic, protejarea unei mânute de elemente portante.</li>
+      </ul>
+      <br>
+      <em>
+        <p class="conclusion">
+          De aceea identitatea se simte ca un fapt. Reprezentarea este construită prin operațiuni, dar este experimentată drept ceea ce este — așa cum o cameră se simte drept pur și simplu lumea pentru cine a încetat să mai observe pereții ei.
+        </p>
+      </em>
+    </section>
+
+    <section class="section">
+      <h2>Ce Acționează Asupra Identității</h2>
+      <br>
+      <em>
+        <p class="conclusion">
+          Auto-reprezentarea nu este statică. Trei lucruri acționează asupra ei continuu — iar fiecare o poate confirma sau tensiona:
+        </p>
+      </em>
+      <ul>
+        <li><strong>Întoarcerile.</strong> Ceea ce face câmpul se întoarce — rezultate, răspunsuri, efecte — și fiecare întoarcere este citită prin auto-reprezentare. Întoarcerile care se potrivesc sunt păstrate drept dovadă; cele care nu se potrivesc sunt scoase din numărare, reclasificate sau puse pe seama împrejurărilor. Reprezentarea supraviețuiește din ceea ce numără.</li>
+        <br>
+        <li><strong>Reprezentările moștenite.</strong> O parte din auto-reprezentare nu a fost construită deloc de câmp — a fost purtată de la alte câmpuri: familie, școală, platforme, medii timpurii. O reprezentare moștenită operează identic cu una construită, cu o diferență: nu a fost niciodată examinată, pentru că a sosit deja instalată.</li>
+        <br>
+        <li><strong>Tensiunea.</strong> Când destule întoarceri încetează să se potrivească — când scoaterea din numărare devine scumpă — reprezentarea este sub tensiune. Tensiunea este semnalul mecanismelor că structura și ceea ce se întoarce din ea s-au despărțit: câmpul operează o reprezentare în timp ce lumea întoarce alta.</li>
+      </ul>
+      <br>
+      <em>
+        <p class="conclusion">
+          Revizuirea, când vine, nu vine prin declarație. Un câmp nu poate anunța o nouă auto-reprezentare în funcțiune — anunțul este el însuși un input, citit prin vechea reprezentare. Revizuirea se întâmplă prin restructurare: angajamentele portante sunt re-examinate, ceea ce a fost comprimat în afara este reconsiderat, iar întoarcerile sunt re-numărate. Reprezentarea se actualizează când operațiunile care au construit-o sunt rulate din nou — nu înainte.
+        </p>
+      </em>
+    </section>
+
+<!-- ===================== -->
+<!-- DINAMICĂ -->
+<!-- ===================== -->
+
+    <section class="section">
+      <h2>Bucle de Feedback</h2>
+      <br>
+      <p>
+        Identitatea rulează cea mai stabilă buclă de pe site. Auto-reprezentarea modelează ce încearcă câmpul; ceea ce încearcă modelează ce se întoarce; ceea ce se întoarce este citit prin auto-reprezentare — care este confirmată, și modelează următoarea încercare. Bucla este stabilă pentru că fiecare trecere întărește structura care a produs-o: câmpul acționează drept ceea ce se deține pe sine a fi, iar acțiunea se întoarce drept dovadă că este.
+      </p>
+      <br>
+      <p>
+        Puterea buclei stă în scoaterea din numărare. Întoarcerile contradictorii nu se acumulează — sunt scoase din numărare pe rând, fiecare pe temeiul ei: contextul nepotrivit, apreciatorul nepotrivit, ziua nepotrivită. Nicio întoarcere scoasă din numărare nu tensionează reprezentarea, și de aceea reprezentarea poate ține ani de zile împotriva unor dovezi care, adunate, nu s-ar potrivi deloc cu ea.
+      </p>
+      <br>
+      <p>
+        Contra-mecanismul este diferențierea, aplicată întoarcerilor. Un câmp poate examina ce scoate din numărare: cât din ceea ce se întoarce nu contează — și prin ce regulă? Regula este a reprezentării însăși, și de aceea a o examina este a examina reprezentarea. O buclă nu este evitată o dată; este examinată la fiecare rundă, iar examinarea este ceea ce ține structura câmpului — și nu auto-reprezentarea lui — pe partea de aprovizionare a revenirii.
+      </p>
+    </section>
+
+<!-- ===================== -->
+<!-- CTA -->
+<!-- ===================== -->
+
+    <section class="section">
+      <h2>Pregătit să îți restructurezi gândirea? Contactează-ne pentru a începe.</h2>
+      <div class="card">
+        <h3>Economisește Timp | Câștigă Valoare | Structurează Cogniția</h3>
+        <p>
+          <a href="contact.html#contact-form">→ Formular de Contact</a>
+        </p>
+      </div>
+    </section>
+
+<!-- ===================== -->
+<!-- CE ÎNSEAMNĂ ACEASTA -->
+<!-- ===================== -->
+
+    <section class="section">
+      <h2>Ce Înseamnă Aceasta</h2>
+      <br>
+      <em>
+        <p class="conclusion">
+          Identitatea este o structură — o auto-reprezentare, construită prin diferențiere, comprimare și aranjare portantă, și confirmată de ceea ce numără drept întoarceri. Nu o esență, nu un destin, nu trecutul însuși.
+        </p>
+      </em>
+      <br>
+      <ul>
+        <li>Auto-reprezentarea se simte ca un fapt pentru că este portantă și confirmată continuu — dar este construită prin operațiuni, iar ceea ce este construit prin operațiuni poate fi descris prin operațiuni.</li>
+        <br>
+        <li>O parte din orice auto-reprezentare a fost moștenită, nu construită — purtată de la alte câmpuri, instalată înainte de examinare. Elementele moștenite și cele construite operează identic, și de aceea nu se simt despărțite.</li>
+        <br>
+        <li>Scoaterea întoarcerilor din numărare este ceea ce ține reprezentarea stabilă — iar regula după care sunt numărate este a reprezentării însăși. A examina regula este a examina structura.</li>
+        <br>
+        <li>Revizuirea se întâmplă prin restructurare, nu prin declarație: angajamentele portante re-examinate, comprimarea rulată din nou, întoarcerile re-numărate. Reprezentarea se actualizează când operațiunile care au construit-o sunt rulate din nou — nu înainte.</li>
+      </ul>
+      <br>
+      <em>
+        <p class="conclusion">
+          Rezultatul nu este un câmp fără identitate. Este un câmp care poate spune, despre auto-reprezentarea lui, ce este construit și ce este moștenit, ce este portant și ce este apărat, și prin ce regulă îi sunt numărate întoarcerile.
+        </p>
+      </em>
+    </section>
+
+<!-- ===================== -->
+<!-- CITEȘTE MAI MULT DESPRE -->
+<!-- ===================== -->
+
+    <section class="section">
+      <div class="card">
+        <h3>Citește mai multe despre: identitatea în cogniție.</h3>
+        <p>
+          <a href="conflicte-de-valori-si-compromisuri-ascunse.html">→ Conflicte de Valori & Compromisuri Ascunse</a>
+        </p>
+        <p>
+          <a href="ce-este-o-problema-si-cum-se-rezolva.html">→ Ce Este o Problemă & Cum Se Rezolvă</a>
+        </p>
+        <p>
+          <a href="glosar.html">→ Glosar de Concepte</a>
+        </p>
+        <p>
+          <a href="intrebari-frecvente.html#FAQ">→ Ce Nu Este Seipsum & La Ce Să Te Aștepți (FAQ)</a>
+        </p>
+      </div>
+    </section>
+
+<!-- ===================== -->
+<!-- OBSERVAȚIE IMPORTANTĂ -->
+<!-- ===================== -->
+
+    <section class="section">
+      <h2>Observație Importantă</h2>
+      <br>
+      <p class="conclusion">
+        Seipsum nu este un serviciu medical, psihologic, juridic sau financiar. Seipsum nu oferă sfaturi, opinii sau soluții predefinite. Ceea ce este descris pe această pagină sunt mecanismele auto-reprezentării ca operațiuni în cogniție — nu instrucțiuni pentru schimbarea identității cuiva, și nu un substitut pentru evaluare profesională.
+      </p>
+    </section>
+
+<!-- ===================== -->
+<!-- CONTACT -->
+<!-- ===================== -->
+
+    <section class="section">
+      <h2>Seipsum — Servicii Cognitive</h2>
+      <p>
+        Pentru a afla mai multe despre Serviciile de Structurare Cognitive Seipsum, te rugăm să vizitezi secțiunea serviciilor.
+      </p>
+      <p>
+        <a href="index.html#services">→ Seipsum — Servicii Cognitive</a>
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>Contact / Formular de Rezonanță</h2>
+      <p>
+        Dacă perspectiva Seipsum rezonează cu tine și dorești să discuți cum pot serviciile noastre să susțină obiectivele tale, te rugăm să vizitezi pagina de contact.
+      </p>
+      <p>
+        <a href="contact.html#contact-form">→ Formular de Contact</a>
+      </p>
+    </section>
+
+    <section class="section contact-email">
+      <h2>Contact / Acces</h2>
+      <p>Pentru acces la Serviciile Cognitive Structurate, te rugăm să scrii la:</p>
+      <p>
+        <a href="mailto:contact@seipsum.org">contact@seipsum.org</a>
+      </p>
+    </section>
+
+    <!-- FOOTER.1 — Colaborare -->
+    <section class="section">
+      <div>
+        <p>
+          Seipsum a fost dezvoltat în colaborare cu Meșterul-Gânditor
+        </p>
+      </div>
+    </section>
+
+    <!-- FOOTER.2 -->
+    <div class="footer-collaboration">
+      <p>
+        Pentru colaborări, vă rugăm scrieți la adresa:
+        <a href="mailto:contact@seipsum.org">contact@seipsum.org</a>
+      </p>
+    </div>
+
+    <!-- FOOTER.3 -->
+    <footer class="footer">
+      <p class="footer-links">
+        <a href="index.html">Acasă</a>
+        <span class="divider">|</span>
+        <a href="privacy-policy.html">Politica de Confidențialitate</a>
+        <span class="divider">|</span>
+        <a href="terms-of-use.html">Termeni de Utilizare</a>
+        <span class="divider">|</span>
+        <a href="disclaimer.html">Declinarea Responsabilității</a>
+      </p>
+      <p class="footer-rights">
+        Seipsum — Sisteme Cognitive Structurate<br>
+        © 2026 Seipsum. Toate drepturile rezervate
+      </p>
+    </footer>
+
+  </div>
+
+  <!-- BANNER COOKIES + scripts — copiați verbatim din landing.html -->
+
+</body>
+</html>
