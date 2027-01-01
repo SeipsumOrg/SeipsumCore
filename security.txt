@@ -1,4 +1,4 @@
 Contact: mailto:admin@seipsum.org
-Expires: 2027-01-01T00:00:00.000Z
+Expires: 2028-05-22T00:00:00.000Z
 Preferred-Languages: en, ro
 Canonical: https://seipsum.org/security.txt
